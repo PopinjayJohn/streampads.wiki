@@ -1,0 +1,2 @@
+1. Must completely restart chrome when installing gamepads or chrome will not update `navigator.getGamepads`
+1. A page refresh will not trigger events again if already triggered, `gamepadconnected`and `gamepaddisconnected`
